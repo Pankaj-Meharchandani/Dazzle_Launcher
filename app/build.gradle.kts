@@ -21,6 +21,18 @@ android {
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }
 
+    flavorDimensions += "distribution"
+    productFlavors {
+        create("github") {
+            dimension = "distribution"
+            applicationId = "com.sionque.dazzle"
+        }
+        create("fdroid") {
+            dimension = "distribution"
+            applicationId = "in.sionque.dazzle"
+        }
+    }
+
     buildTypes {
         release {
             optimization {

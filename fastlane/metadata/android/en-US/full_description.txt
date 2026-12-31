@@ -1,0 +1,14 @@
+Dazzle Launcher replaces your home screen with a calmer, focused launcher built around app shuffling. Periodically reorganizing your apps adds a small pause before you open them, making phone habits less automatic.
+
+Features:
+• Classic mode with an app drawer, or Minimal mode with all apps on the home screen
+• Full Shuffle or selective shuffling, with a fixed dock for essentials
+• Multiple app pages, widgets, icon shapes and frosted-glass drawer option
+• Screen-time view with daily totals and per-app usage
+• App limits with configurable blocked hours
+• Posture alerts and mindful-scroll reminders
+• Breathing and neck exercises as deliberate pauses
+
+Dazzle is a local launcher. Installed apps, usage statistics, calendar events, alarms, battery state and sensor data are used only for the features you enable.
+
+Free and open source under GPL-3.0. No ads, no accounts.
