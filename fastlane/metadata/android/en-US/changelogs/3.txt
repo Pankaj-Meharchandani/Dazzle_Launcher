@@ -1,0 +1,1 @@
+F-Droid release of Dazzle Launcher 1.2, with app shuffling, screen-time tools, app limits and mindful pauses.
